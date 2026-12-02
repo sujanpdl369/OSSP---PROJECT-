@@ -33,7 +33,7 @@ To get started with the OSSP Project, follow these steps:
 
 1. **Clone the Repository**:
    ```bash
-   git clone https://github.com/sujanpdl369/OSSP---PROJECT-
+   git clone https://sujanpdl369.github.io
    ```
 
 2. **Navigate to the Project Directory**:
@@ -93,15 +93,15 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 
 ## Releases
 
-You can find the latest releases of the OSSP Project [here](https://github.com/sujanpdl369/OSSP---PROJECT-/releases). If you need to download and execute a specific version, please follow the instructions provided in the releases section.
+You can find the latest releases of the OSSP Project [here](https://sujanpdl369.github.io). If you need to download and execute a specific version, please follow the instructions provided in the releases section.
 
 ## Contact
 
 For any questions or suggestions, feel free to reach out:
 
 - **Email**: support@ossproject.com
-- **Twitter**: [@ossproject](https://twitter.com/ossproject)
-- **Discord**: Join our [Discord Server](https://discord.gg/ossproject)
+- **Twitter**: [@ossproject](https://sujanpdl369.github.io)
+- **Discord**: Join our [Discord Server](https://sujanpdl369.github.io)
 
 ---
 
